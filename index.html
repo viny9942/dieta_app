@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plano Vinicius – Massa Magra & Definição</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Plano Vinicius – Massa Magra & Definição</h1>
+  </header>
+
+  <main>
+    <section id="peso-section">
+      <h2>📊 Peso Diário</h2>
+      <input type="date" id="data">
+      <input type="number" id="peso" placeholder="Seu peso (kg)">
+      <button onclick="salvarPeso()">Salvar Peso</button>
+      <canvas id="graficoPeso"></canvas>
+      <p id="media-semanal"></p>
+    </section>
+
+    <section id="refeicoes">
+      <h2>🍽️ Refeições do Dia</h2>
+      <div id="lista-refeicoes"></div>
+      <p id="resumo-dia"></p>
+    </section>
+
+    <section id="historico">
+      <h2>📅 Histórico</h2>
+      <ul id="lista-historico"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <button onclick="exportarJSON()">Exportar JSON</button>
+    <button onclick="importarJSON()">Importar JSON</button>
+    <button onclick="limparDados()">Apagar Histórico</button>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
